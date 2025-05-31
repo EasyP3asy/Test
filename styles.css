@@ -1,0 +1,65 @@
+@charset "UTF-8";
+
+
+
+@font-face {
+    font-family: Inter;
+    src: url("fonts/Inter/static/Inter_28pt-Light.ttf") format("truetype");   
+    font-weight: lighter;
+}
+
+
+@font-face {
+    font-family: Inter;
+    src: url("fonts/Inter/static/Inter_28pt-Regular.ttf") format("truetype");    
+}
+
+
+
+@font-face {
+    font-family: Inter;
+    src: url("fonts/Inter/static/Inter_18pt-Bold.ttf") format("truetype");
+    font-weight: bold;
+    
+}
+
+
+
+*{
+    padding: 0;
+    margin: 0;   
+    box-sizing: border-box; 
+    font-family: sans-serif;
+}
+
+a{
+    font-family: Inter , sans-serif;
+    text-decoration: none;
+}
+
+
+a:visited{
+    font-family: Inter , sans-serif;    
+    color: black;
+}
+
+html{
+    background-color: #F4F4F4;
+    height: 100%;
+}
+
+
+body{
+    height: 100%; 
+    font-family: Inter , sans-serif; 
+   
+}
+
+
+
+
+
+
+
+
+
